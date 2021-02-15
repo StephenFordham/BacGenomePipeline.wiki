@@ -1,31 +1,14 @@
-### Usage Recommendations
-<hr>
+The simplest way to install BacGenomePipeline is running the following command:
 
-I recommend running BacGenomePipeline from your virtual environment.
-To run BacGenomePipeline anywhere, make sure to run the following commands on your terminal:
+    conda install -c stephenfordham bacgenomepipeline
 
-    chmod +x BacGenomePipeline.py
+I recommend installing BacGenomePipeline in a conda virtual environment:
+For example:
+
+    conda create -n bio_venv
     
-Move executable to your selected bin directory
-To find bin path on Linux, simply run:
- 
-     echo $PATH
-     
-Then copy script to bin path, for example:  
+    conda activate bio_venv
     
-    cp BacGenomePipeline.py /home/stephen/.local/bin/BacGenomePipeline
-    
- Now simply run the script as follows:
- 
-    BacGenomePipeline -f reads.fastq -n -d flye_amr_dir -p pol_dir -a bac_amr_dir
-    
- 
-Alternatively, run BacGenomePipeline as shown below. Here, the fastq file **must** be
-in the same working directory as the script calling it. 
+    (bio_venv) conda install -c stephenfordham bacgenomepipeline
 
-## Running BacGenomePipeline Guide
-
-
- <img src=https://github.com/StephenFordham/BacGenomePipeline/blob/main/static/BacGenomePipeline.gif width=1000>
- 
-
+Enter y, when promoted to install dependenies in your terminal window. 
