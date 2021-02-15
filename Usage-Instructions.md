@@ -1,7 +1,7 @@
 ## Usage Instructions
 
 
- <b>usage: python BacGenomePipeline.py [-h] -f  [-n] -d  -p -a</b>
+ <b>usage: BacGenomePipeline.py [-h] -f  [-n] -d  -p -a</b>
 
               Complete Bacterial Genome Assembly and Annotation Pipeline
 
@@ -16,10 +16,10 @@
        
 ### Example Usage (Short argument flags)
 
-    python BacGenomePipeline.py -f reads.fastq -n -d flye_amr_dir -p pol_dir -a bac_amr_dir
+    BacGenomePipeline -f reads.fastq -n -d flye_amr_dir -p pol_dir -a bac_amr_dir
     
 ### Example Usage (Long argument flags)
 
-    python BacGenomePipeline.py --fastq_file reads.fastq --nanostats --flye_dir flye_asm_dir --polished_dir complete_pol_dir --amr_dir bac_amr_dir
+    BacGenomePipeline --fastq_file reads.fastq --nanostats --flye_dir flye_asm_dir --polished_dir complete_pol_dir --amr_dir bac_amr_dir
     
 <br>
