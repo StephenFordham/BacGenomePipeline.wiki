@@ -9,7 +9,7 @@ assembly.gfa file in flye directory rendered via Bandage
 
 
 <sub>Figure 1. Whole genome assembly XDR of _K. pneumoniae_ ATCC700721 <br>
-1 completely closed Sample AMR data available via amr_dir <br>
+1 completely closed chromosome <br>
 5 completely closed plasmids <br>
 </sub>
 
@@ -19,5 +19,8 @@ assembly.gfa file in flye directory rendered via Bandage
 
 <sub>Figure 2  Sample AMR data available via amr_dir </sub><br>
 
+<img src=https://github.com/StephenFordham/BacGenomePipeline/blob/main/static/virulence_metadata.png />
+
+<sub>Figure 3  Sample virulence gene data obtained when the entire pipeline or the annotaion portion of the pipeline runs </sub><br>
 
 <br>
